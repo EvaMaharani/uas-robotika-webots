@@ -1,0 +1,83 @@
+#VRML_SIM R2025a utf8
+
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/backgrounds/protos/TexturedBackground.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/backgrounds/protos/TexturedBackgroundLight.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/floors/protos/RectangleArena.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/robots/gctronic/e-puck/protos/E-puck.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/factory/containers/protos/WoodenBox.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/balls/protos/Ball.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/factory/containers/protos/CardboardBox.proto"
+
+WorldInfo {
+}
+Viewpoint {
+  orientation 0.5266354190351673 0.021015110436418998 -0.8498314542019485 3.0737891086031235
+  position 1.4136859783821285 -0.10646561918717165 2.3324132283925314
+}
+TexturedBackground {
+}
+TexturedBackgroundLight {
+}
+RectangleArena {
+  translation -0.00978808 -0.0152678 0
+  floorSize 2 2
+}
+E-puck {
+  hidden position_0_0 6665.755448510651
+  hidden position_0_1 6690.8301146446565
+  hidden linearVelocity_0 0.022131581331278915 -0.09762324836806943 -5.19383268064383e-08
+  hidden angularVelocity_0 0.006525653234516825 0.0015010927897528075 -1.2263306754387627e-05
+  hidden rotation_1 0 1 0 5.579022900289483
+  hidden linearVelocity_1 0.022137403270682646 -0.09765622209520695 -4.625099633219551e-08
+  hidden angularVelocity_1 4.882794297635303 1.1069440399416837 -8.649168092878371e-06
+  hidden rotation_2 0 1 0 5.520947805576521
+  hidden linearVelocity_2 0.022140755561572786 -0.09765546014905696 -9.911194556309205e-08
+  hidden angularVelocity_2 4.88278979570837 1.1069638974544342 3.1100865113584414e-06
+  translation -0.5678810690353215 0.14555778017569698 -6.396723269607406e-05
+  rotation -0.00038034131539723884 -0.0004734861494758606 0.999999815575658 -1.347859391381193
+  controller "my_project1_menghindari_dinding"
+}
+WoodenBox {
+  translation 0.385674 -0.121578 0.05
+  rotation 0 0 -1 -5.307179586466759e-06
+  size 0.15 0.15 0.15
+}
+WoodenBox {
+  translation -0.690383 -0.364915 0.05
+  rotation 0 0 -1 -5.307179586466759e-06
+  name "wooden box(2)"
+  size 0.15 0.15 0.15
+}
+WoodenBox {
+  translation -0.710351 0.270183 0.05
+  name "wooden box(1)"
+  size 0.15 0.15 0.15
+}
+WoodenBox {
+  translation -0.217686 0.388622 0.05
+  name "wooden box(3)"
+  size 0.15 0.15 0.15
+}
+WoodenBox {
+  translation 0.201227 -0.329877 0.05
+  name "wooden box(4)"
+  size 0.2 0.2 0.2
+}
+WoodenBox {
+  translation 0.04466 0.31517 0.05
+  name "wooden box(5)"
+  size 0.2 0.2 0.2
+}
+Ball {
+  translation -0.016825855565884673 0.7907029735510414 0.03241368535516182
+  rotation -9.358315037303938e-11 4.9279864044166245e-12 -1 0.002874736066883699
+}
+Ball {
+  translation -0.24873449750276255 -0.15401849560374944 0.03241368535516182
+  rotation 4.808613434397158e-13 8.925586180808014e-13 -1 0.16016086723412354
+  name "ball(1)"
+}
+CardboardBox {
+  translation 0.75975 0.262372 0.1
+  size 0.2 0.2 0.2
+}
