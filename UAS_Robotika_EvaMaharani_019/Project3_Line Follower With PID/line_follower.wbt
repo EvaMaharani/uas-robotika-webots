@@ -1,0 +1,106 @@
+#VRML_SIM R2025a utf8
+
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/backgrounds/protos/TexturedBackground.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/backgrounds/protos/TexturedBackgroundLight.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/floors/protos/RectangleArena.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/robots/gctronic/e-puck/protos/E-puck.proto"
+EXTERNPROTO "../protos/TrackThree.proto"
+
+WorldInfo {
+  info [
+    "UAS Robotika - Project-3: Line Follower dengan Kendali PID"
+  ]
+  title "Project-3 Line Follower PID"
+}
+Viewpoint {
+  orientation 0.39978311453960386 -0.45943067601002346 -0.7931562993950102 4.619852227745801
+  position -0.5429507458468814 -2.691558622561006 4.1630527415951315
+}
+TexturedBackground {
+}
+TexturedBackgroundLight {
+}
+RectangleArena {
+  translation 0 0 -0.01
+  floorSize 2 2
+  floorTileSize 2 2
+  floorAppearance PBRAppearance {
+    roughness 1
+    metalness 0
+  }
+  wallHeight 0.05
+}
+TrackThree {
+  size 1.9 0.9
+}
+E-puck {
+  hidden position_0_0 7619.583214160876
+  hidden position_0_1 7089.0333038262215
+  hidden linearVelocity_0 0.060060401523529025 -0.0012258201733982247 6.830147382672294e-09
+  hidden angularVelocity_0 9.861735818856508e-05 0.004856513515250891 -0.016956628874052235
+  hidden rotation_1 0 -1 0 6.044904109834987
+  hidden linearVelocity_1 0.060525456229090495 -0.001235560306488484 -1.3696430706775526e-09
+  hidden angularVelocity_1 0.06180454403509151 3.028226931145669 -0.01735411461439512
+  hidden rotation_2 0 1 0 4.103456691003915
+  hidden linearVelocity_2 0.05964391463593467 -0.0012171107899051222 1.3670523498956171e-09
+  hidden angularVelocity_2 0.06082896100153815 2.980236873829684 -0.017344792663408465
+  translation 0.11523950923230963 -0.33114350204626036 -6.397381866821497e-05
+  rotation -0.001019959431018658 0.017926604137944512 -0.9998387852783269 0.02073299378425266
+  controller "my_project3_line_follower_with_pid"
+  controllerArgs [
+    "3"
+    "2"
+  ]
+  groundSensorsSlot [
+    DistanceSensor {
+      translation 0.03 0.02 0.01
+      rotation 0 1 0 1.5708
+      name "sen_kiri_luar"
+      lookupTable [
+        0 1000 0
+        0.1 0 0
+      ]
+      type "infra-red"
+    }
+    DistanceSensor {
+      translation 0.03 0.01 0.01
+      rotation 0 1 0 1.5708
+      name "sen_kiri"
+      lookupTable [
+        0 1000 0
+        0.1 0 0
+      ]
+      type "infra-red"
+    }
+    DistanceSensor {
+      translation 0.03 0 0.01
+      rotation 0 1 0 1.5708
+      name "sen_tengah"
+      lookupTable [
+        0 1000 0
+        0.1 0 0
+      ]
+      type "infra-red"
+    }
+    DistanceSensor {
+      translation 0.03 -0.01 0.01
+      rotation 0 1 0 1.5708
+      name "sen_kanan"
+      lookupTable [
+        0 1000 0
+        0.1 0 0
+      ]
+      type "infra-red"
+    }
+    DistanceSensor {
+      translation 0.03 -0.02 0.01
+      rotation 0 1 0 1.5708
+      name "sen_kanan_luar"
+      lookupTable [
+        0 1000 0
+        0.1 0 0
+      ]
+      type "infra-red"
+    }
+  ]
+}
